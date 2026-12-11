@@ -13,9 +13,9 @@ public final class PilotsHelmetModel {
 
         PartDefinition hat = mesh.head.addOrReplaceChild("pilots_helmet",
                 CubeListBuilder.create()
-                        .texOffs(40, 13).addBox(-4.0F, -11.0F, -5.0F, 9.0F, 11.0F, 1.0F, CubeDeformation.NONE)
-                        .texOffs(22, 41).addBox(-4.0F, -11.0F, 4.0F, 9.0F, 11.0F, 1.0F, CubeDeformation.NONE)
-                        .texOffs(0, 26).addBox(-5.0F, -11.0F, -5.0F, 1.0F, 8.0F, 10.0F, CubeDeformation.NONE)
+                        .texOffs(40, 15).addBox(-4.0F, -11.0F, -5.0F, 9.0F, 9.0F, 1.0F, CubeDeformation.NONE)
+                        .texOffs(22, 43).addBox(-4.0F, -11.0F, 4.0F, 9.0F, 9.0F, 1.0F, CubeDeformation.NONE)
+                        .texOffs(0, 27).addBox(-5.0F, -11.0F, -5.0F, 1.0F, 7.0F, 10.0F, CubeDeformation.NONE)
                         .texOffs(0, 13).addBox(-5.0F, -14.0F, -5.0F, 10.0F, 3.0F, 10.0F, CubeDeformation.NONE)
                         .texOffs(22, 26).addBox(5.0F, -14.0F, -5.0F, 2.0F, 5.0F, 10.0F, CubeDeformation.NONE)
                         .texOffs(46, 25).addBox(-2.0F, -10.0F, -7.0F, 5.0F, 5.0F, 2.0F, CubeDeformation.NONE)

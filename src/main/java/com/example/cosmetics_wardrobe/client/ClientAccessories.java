@@ -34,6 +34,8 @@ public final class ClientAccessories {
         addModel(event, ModAccessories.VIKING_HELMET, VikingHelmetModel::create);
         addModel(event, ModAccessories.MINERS_HELMET, MinersHelmetModel::create);
         addModel(event, ModAccessories.PILOTS_HELMET, PilotsHelmetModel::create);
+        addModel(event, ModAccessories.JUDGES_WIG, JudgesWigModel::create);
+        addModel(event, ModAccessories.TOP_HAT, TopHatModel::create);
 
     }
 
