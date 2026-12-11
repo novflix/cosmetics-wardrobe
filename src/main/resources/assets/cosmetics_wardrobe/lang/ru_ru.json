@@ -5,7 +5,8 @@
   "item.cosmetics_wardrobe.simple_clown_mask": "Простая маска клоуна",
   "item.cosmetics_wardrobe.creeper_mask": "Маска крипера",
   "item.cosmetics_wardrobe.box": "Коробка",
-  "item.cosmetics_wardrobe.green_cap": "Зелёная кепка",
   "item.cosmetics_wardrobe.ranas_hat": "Шляпа Раны",
-  "item.cosmetics_wardrobe.warm_hat": "Тёплая шапка"
+  "item.cosmetics_wardrobe.warm_hat": "Тёплая шапка",
+  "item.cosmetics_wardrobe.chefs_hat": "Поварской колпак",
+  "item.cosmetics_wardrobe.viking_helmet": "Шлем викинга"
 }

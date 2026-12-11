@@ -28,9 +28,10 @@ public final class ClientAccessories {
         addModel(event, ModAccessories.SIMPLE_CLOWN_MASK, SimpleClownMaskModel::create);
         addModel(event, ModAccessories.CREEPER_MASK, CreeperMaskModel::create);
         addModel(event, ModAccessories.BOX, BoxModel::create);
-        addModel(event, ModAccessories.GREEN_CAP, GreenCapModel::create);
         addModel(event, ModAccessories.RANAS_HAT, RanasHatModel::create);
         addModel(event, ModAccessories.WARM_HAT, WarmHatModel::create);
+        addModel(event, ModAccessories.CHEFS_HAT, ChefsHatModel::create);
+        addModel(event, ModAccessories.VIKING_HELMET, VikingHelmetModel::create);
 
     }
 

@@ -51,11 +51,13 @@ public final class ModAccessories {
 
     public static final DeferredItem<ArmorItem> BOX = accessory("box", BodyPart.HEAD);
 
-    public static final DeferredItem<ArmorItem> GREEN_CAP = accessory("green_cap", BodyPart.HEAD);
-
     public static final DeferredItem<ArmorItem> RANAS_HAT = accessory("ranas_hat", BodyPart.HEAD);
 
     public static final DeferredItem<ArmorItem> WARM_HAT = accessory("warm_hat", BodyPart.HEAD);
+
+    public static final DeferredItem<ArmorItem> CHEFS_HAT = accessory("chefs_hat", BodyPart.HEAD);
+
+    public static final DeferredItem<ArmorItem> VIKING_HELMET = accessory("viking_helmet", BodyPart.HEAD);
 
     public static DeferredItem<ArmorItem> accessory(String id, BodyPart bodyPart) {
 
