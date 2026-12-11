@@ -1,0 +1,70 @@
+{
+  "parent": "minecraft:block/block",
+  "textures": {
+    "0": "cosmetics_wardrobe:item/green_cap_3d",
+    "particle": "cosmetics_wardrobe:item/green_cap_3d"
+  },
+  "elements": [
+    {
+      "name": "cap",
+      "from": [3.5, 6, 3.4],
+      "to": [12.5, 10, 12.4],
+      "faces": {
+        "north": {"uv": [2.25, 2.25, 4.5, 3.25], "texture": "#0"},
+        "south": {"uv": [6.75, 2.25, 9.0, 3.25], "texture": "#0"},
+        "west":  {"uv": [0.0, 2.25, 2.25, 3.25], "texture": "#0"},
+        "east":  {"uv": [4.5, 2.25, 6.75, 3.25], "texture": "#0"},
+        "up":    {"uv": [2.25, 0.0, 4.5, 2.25], "texture": "#0"},
+        "down":  {"uv": [4.5, 0.0, 6.75, 2.25], "texture": "#0"}
+      }
+    },
+    {
+      "name": "brim",
+      "from": [12.5, 6.5, 4.0],
+      "to": [17.5, 7.5, 12.0],
+      "faces": {
+        "north": {"uv": [2.0, 5.25, 3.25, 5.5], "texture": "#0"},
+        "south": {"uv": [5.25, 5.25, 6.5, 5.5], "texture": "#0"},
+        "west":  {"uv": [0.0, 5.25, 2.0, 5.5], "texture": "#0"},
+        "east":  {"uv": [3.25, 5.25, 5.25, 5.5], "texture": "#0"},
+        "up":    {"uv": [2.0, 3.25, 3.25, 5.25], "texture": "#0"},
+        "down":  {"uv": [3.25, 3.25, 4.5, 5.25], "texture": "#0"}
+      }
+    },
+    {
+      "name": "button",
+      "from": [6.5, 10, 6.4],
+      "to": [9.5, 11, 9.4],
+      "faces": {
+        "north": {"uv": [0.75, 6.25, 1.5, 6.5], "texture": "#0"},
+        "south": {"uv": [2.25, 6.25, 3.0, 6.5], "texture": "#0"},
+        "west":  {"uv": [0.0, 6.25, 0.75, 6.5], "texture": "#0"},
+        "east":  {"uv": [1.5, 6.25, 2.25, 6.5], "texture": "#0"},
+        "up":    {"uv": [0.75, 5.5, 1.5, 6.25], "texture": "#0"},
+        "down":  {"uv": [1.5, 5.5, 2.25, 6.25], "texture": "#0"}
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [30, 225, 0],
+      "translation": [-1.5, 0.5, 0],
+      "scale": [0.75, 0.75, 0.75]
+    },
+    "ground": {
+      "rotation": [0, 0, 0],
+      "translation": [0, 2, 0],
+      "scale": [0.4, 0.4, 0.4]
+    },
+    "thirdperson_righthand": {
+      "rotation": [75, 45, 0],
+      "translation": [0, 2.5, 0],
+      "scale": [0.45, 0.45, 0.45]
+    },
+    "firstperson_righthand": {
+      "rotation": [0, 45, 0],
+      "translation": [0, 2, 0],
+      "scale": [0.45, 0.45, 0.45]
+    }
+  }
+}
