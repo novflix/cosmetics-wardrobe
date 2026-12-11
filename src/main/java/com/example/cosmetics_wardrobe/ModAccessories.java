@@ -59,6 +59,10 @@ public final class ModAccessories {
 
     public static final DeferredItem<ArmorItem> VIKING_HELMET = accessory("viking_helmet", BodyPart.HEAD);
 
+    public static final DeferredItem<ArmorItem> MINERS_HELMET = accessory("miners_helmet", BodyPart.HEAD);
+
+    public static final DeferredItem<ArmorItem> PILOTS_HELMET = accessory("pilots_helmet", BodyPart.HEAD);
+
     public static DeferredItem<ArmorItem> accessory(String id, BodyPart bodyPart) {
 
         Holder<ArmorMaterial> material = MATERIALS.register(id, () -> new ArmorMaterial(

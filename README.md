@@ -7,7 +7,7 @@
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-62B47A?style=flat-square)](https://www.minecraft.net/)
 [![NeoForge](https://img.shields.io/badge/NeoForge-21.1.268-F28C28?style=flat-square)](https://neoforged.net/)
 [![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://adoptium.net/)
-[![Version](https://img.shields.io/badge/Version-Alpha%200.1.0-blueviolet?style=flat-square)](#version-history)
+[![Version](https://img.shields.io/badge/Version-Alpha%200.2.0-blueviolet?style=flat-square)](#version-history)
 [![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=flat-square)](./TEMPLATE_LICENSE.txt)
 
 </div>
@@ -38,6 +38,8 @@ Each item is wearable in the helmet slot and uses a custom 3D item model + a cus
 | Warm Hat | `warm_hat` |
 | Chef's Hat | `chefs_hat` |
 | Viking Helmet | `viking_helmet` |
+| Miner's Helmet | `miners_helmet` |
+| Pilot's Helmet | `pilots_helmet` |
 
 ## Getting Started
 
@@ -128,7 +130,7 @@ src/
 
 ## Versioning
 
-**Current version:** `Alpha 0.1.0`
+**Current version:** `Alpha 0.2.0`
 
 This project uses a simple semantic versioning scheme during alpha development: `Alpha MAJOR.MINOR.PATCH`.
 
@@ -149,7 +151,14 @@ This project uses a simple semantic versioning scheme during alpha development: 
 
 ## Version History
 
-### Alpha 0.1.0 (Current)
+### Alpha 0.2.0 (Current)
+
+- Added 2 new head cosmetics:
+  - Miner's Helmet
+  - Pilot's Helmet
+- Adjusted positioning for newly added helmets.
+
+### Alpha 0.1.0
 
 - Initial public alpha release.
 - Added the **Cosmetics Wardrobe** creative tab.
