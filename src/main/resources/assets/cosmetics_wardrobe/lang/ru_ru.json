@@ -7,10 +7,12 @@
   "item.cosmetics_wardrobe.box": "Коробка",
   "item.cosmetics_wardrobe.ranas_hat": "Шляпа Раны",
   "item.cosmetics_wardrobe.warm_hat": "Тёплая шапка",
+  "item.cosmetics_wardrobe.warm_hat_2": "Тёплая шапка 2",
   "item.cosmetics_wardrobe.chefs_hat": "Поварской колпак",
   "item.cosmetics_wardrobe.viking_helmet": "Шлем викинга",
   "item.cosmetics_wardrobe.miners_helmet": "Шахтёрская каска",
   "item.cosmetics_wardrobe.pilots_helmet": "Шлем пилота",
   "item.cosmetics_wardrobe.judges_wig": "Парик судьи",
-  "item.cosmetics_wardrobe.top_hat": "Цилиндр"
+  "item.cosmetics_wardrobe.top_hat": "Цилиндр",
+  "item.cosmetics_wardrobe.straw_hat": "Соломенная шляпа"
 }

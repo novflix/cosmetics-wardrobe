@@ -7,7 +7,7 @@
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-62B47A?style=flat-square)](https://www.minecraft.net/)
 [![NeoForge](https://img.shields.io/badge/NeoForge-21.1.268-F28C28?style=flat-square)](https://neoforged.net/)
 [![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://adoptium.net/)
-[![Version](https://img.shields.io/badge/Version-Alpha%200.3.0-blueviolet?style=flat-square)](#version-history)
+[![Version](https://img.shields.io/badge/Version-Alpha%200.4.0-blueviolet?style=flat-square)](#version-history)
 [![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=flat-square)](./TEMPLATE_LICENSE.txt)
 
 </div>
@@ -42,6 +42,8 @@ Each item is wearable in the helmet slot and uses a custom 3D item model + a cus
 | Pilot's Helmet | `pilots_helmet` |
 | Judge's Wig | `judges_wig` |
 | Top Hat | `top_hat` |
+| Straw Hat | `straw_hat` |
+| Warm Hat 2 | `warm_hat_2` |
 
 ## Getting Started
 
@@ -132,7 +134,7 @@ src/
 
 ## Versioning
 
-**Current version:** `Alpha 0.3.0`
+**Current version:** `Alpha 0.4.0`
 
 This project uses a simple semantic versioning scheme during alpha development: `Alpha MAJOR.MINOR.PATCH`.
 
@@ -153,7 +155,16 @@ This project uses a simple semantic versioning scheme during alpha development: 
 
 ## Version History
 
-### Alpha 0.3.0 (Current)
+### Alpha 0.4.0 (Current)
+
+- Added 2 new head cosmetics:
+  - Straw Hat
+  - Warm Hat 2
+- Updated Top Hat textures with revised version from `to-add`.
+- Restored the original Warm Hat and kept the new variant as a separate item.
+- Adjusted positioning/rotation for Straw Hat and Warm Hat 2.
+
+### Alpha 0.3.0
 
 - Added 2 new head cosmetics:
   - Judge's Wig

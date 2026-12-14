@@ -55,6 +55,8 @@ public final class ModAccessories {
 
     public static final DeferredItem<ArmorItem> WARM_HAT = accessory("warm_hat", BodyPart.HEAD);
 
+    public static final DeferredItem<ArmorItem> WARM_HAT_2 = accessory("warm_hat_2", BodyPart.HEAD);
+
     public static final DeferredItem<ArmorItem> CHEFS_HAT = accessory("chefs_hat", BodyPart.HEAD);
 
     public static final DeferredItem<ArmorItem> VIKING_HELMET = accessory("viking_helmet", BodyPart.HEAD);
@@ -66,6 +68,8 @@ public final class ModAccessories {
     public static final DeferredItem<ArmorItem> JUDGES_WIG = accessory("judges_wig", BodyPart.HEAD);
 
     public static final DeferredItem<ArmorItem> TOP_HAT = accessory("top_hat", BodyPart.HEAD);
+
+    public static final DeferredItem<ArmorItem> STRAW_HAT = accessory("straw_hat", BodyPart.HEAD);
 
     public static DeferredItem<ArmorItem> accessory(String id, BodyPart bodyPart) {
 
