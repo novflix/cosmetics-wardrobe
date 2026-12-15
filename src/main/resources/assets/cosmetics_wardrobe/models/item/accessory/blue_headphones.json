@@ -1,0 +1,31 @@
+{
+  "parent": "minecraft:block/block",
+  "gui_light": "side",
+  "loader": "neoforge:obj",
+  "model": "cosmetics_wardrobe:models/item/accessory/blue_headphones.obj",
+  "flip_v": true,
+  "automatic_culling": false,
+  "textures": {
+    "0": "cosmetics_wardrobe:models/armor/blue_headphones_layer_1",
+    "particle": "cosmetics_wardrobe:models/armor/blue_headphones_layer_1"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        10,
+        201,
+        0
+      ],
+      "translation": [
+        0.0,
+        0.0652,
+        0
+      ],
+      "scale": [
+        0.9101,
+        0.9101,
+        0.9101
+      ]
+    }
+  }
+}

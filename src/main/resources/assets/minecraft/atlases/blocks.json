@@ -1,0 +1,19 @@
+{
+  "sources": [
+    {"type": "minecraft:single", "resource": "cosmetics_wardrobe:models/armor/blue_headphones_layer_1"},
+    {"type": "minecraft:single", "resource": "cosmetics_wardrobe:models/armor/box_layer_1"},
+    {"type": "minecraft:single", "resource": "cosmetics_wardrobe:models/armor/chefs_hat_layer_1"},
+    {"type": "minecraft:single", "resource": "cosmetics_wardrobe:models/armor/creeper_mask_layer_1"},
+    {"type": "minecraft:single", "resource": "cosmetics_wardrobe:models/armor/judges_wig_layer_1"},
+    {"type": "minecraft:single", "resource": "cosmetics_wardrobe:models/armor/miners_helmet_layer_1"},
+    {"type": "minecraft:single", "resource": "cosmetics_wardrobe:models/armor/pilots_helmet_layer_1"},
+    {"type": "minecraft:single", "resource": "cosmetics_wardrobe:models/armor/ranas_hat_layer_1"},
+    {"type": "minecraft:single", "resource": "cosmetics_wardrobe:models/armor/simple_clown_mask_layer_1"},
+    {"type": "minecraft:single", "resource": "cosmetics_wardrobe:models/armor/straw_hat_layer_1"},
+    {"type": "minecraft:single", "resource": "cosmetics_wardrobe:models/armor/top_hat_layer_1"},
+    {"type": "minecraft:single", "resource": "cosmetics_wardrobe:models/armor/viking_helmet_layer_1"},
+    {"type": "minecraft:single", "resource": "cosmetics_wardrobe:models/armor/warm_hat_2_layer_1"},
+    {"type": "minecraft:single", "resource": "cosmetics_wardrobe:models/armor/warm_hat_layer_1"},
+    {"type": "minecraft:single", "resource": "cosmetics_wardrobe:models/armor/wizards_hat_layer_1"}
+  ]
+}

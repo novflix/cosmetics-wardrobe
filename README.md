@@ -15,12 +15,13 @@
 ## Overview
 
 **Cosmetics Wardrobe** is a Minecraft 1.21.1 (NeoForge) mod that adds a collection of cosmetic head accessories.  
-Each item is wearable in the helmet slot and uses a custom 3D item model + a custom in-game armor/head model.
+Each item is wearable in the helmet slot and has a custom 3D item model and a separate 3D model when worn.
+The inventory meshes use the same geometry and texture layout as the worn accessories, with a viewpoint and scale set for each item.
 
 ## Features
 
 - Wearable cosmetic accessories for the helmet slot
-- Custom 3D inventory models (not flat 2D icons)
+- Custom 3D inventory models loaded from Wavefront OBJ assets by NeoForge
 - Custom rendered head models in-game
 - Dedicated creative tab: **Cosmetics Wardrobe**
 - Lightweight content mod (no extra dependencies)
@@ -119,7 +120,7 @@ src/
 │   │       └── *Model.java                # Per-accessory 3D models
 │   ├── resources/assets/cosmetics_wardrobe/
 │   │   ├── lang/                          # Localization (en_us, ru_ru)
-│   │   ├── models/item/                   # 3D inventory item models
+│   │   ├── models/item/                   # Item model references and OBJ meshes
 │   │   └── textures/                      # Item and armor textures
 │   └── templates/
 │       └── META-INF/neoforge.mods.toml    # Mod metadata template

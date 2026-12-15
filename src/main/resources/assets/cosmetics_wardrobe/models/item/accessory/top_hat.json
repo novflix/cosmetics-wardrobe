@@ -1,0 +1,82 @@
+{
+  "parent": "minecraft:block/block",
+  "gui_light": "side",
+  "loader": "neoforge:obj",
+  "model": "cosmetics_wardrobe:models/item/accessory/top_hat.obj",
+  "flip_v": true,
+  "automatic_culling": false,
+  "textures": {
+    "0": "cosmetics_wardrobe:models/armor/top_hat_layer_1",
+    "particle": "cosmetics_wardrobe:models/armor/top_hat_layer_1"
+  },
+  "display": {
+    "gui": {
+      "rotation": [
+        15,
+        201,
+        0
+      ],
+      "translation": [
+        0.0,
+        0.2845,
+        0
+      ],
+      "scale": [
+        0.6959,
+        0.6959,
+        0.6959
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.4,
+        0.4,
+        0.4
+      ]
+    },
+    "thirdperson_righthand": {
+      "rotation": [
+        75,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2.5,
+        0
+      ],
+      "scale": [
+        0.45,
+        0.45,
+        0.45
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        0
+      ],
+      "scale": [
+        0.45,
+        0.45,
+        0.45
+      ]
+    }
+  }
+}
