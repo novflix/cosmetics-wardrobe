@@ -137,22 +137,16 @@ src/
 
 **Current version:** `Alpha 0.4.0`
 
-This project uses a simple semantic versioning scheme during alpha development: `Alpha MAJOR.MINOR.PATCH`.
+The project uses the `Alpha X.Y.Z` format.
 
-### How version numbers change
-
-| Change type | When to use | Version bump | Example |
-|-------------|-------------|--------------|---------|
-| `fix` | Bug fix, model/texture adjustment, small tweak | Patch: `Alpha 0.1.0` -> `Alpha 0.1.1` | `fix: lower chef hat model (Alpha 0.1.1)` |
-| `feat` | New cosmetic item or new feature | Minor: `Alpha 0.1.1` -> `Alpha 0.2.0` | `feat: add viking helmet (Alpha 0.2.0)` |
-| `breaking` | Breaking change, rename/removal, major rework | Major: `Alpha 0.2.0` -> `Alpha 1.0.0` | `breaking: rename accessory IDs (Alpha 1.0.0)` |
+- **Regular changes** increase only the third number by one. This applies to fixes, new accessories, features, translations, and documentation. For example, adding an accessory after `Alpha 0.4.0` gives `Alpha 0.4.1`.
+- **Releases** use a version chosen by the project maintainer. Only the maintainer decides when to change the first or second number.
 
 ### Commit rule
 
-- **Every commit must include a version change.**
-- Write the resulting version in **every commit message** (for example: `feat: add chef hat (Alpha 0.2.0)`).
-- Bump the project version in the same commit (`README.md` and `gradle.properties` / mod metadata) so the code and commit history stay in sync.
-- Do not make commits without specifying the version.
+- Update the version in `README.md` and `gradle.properties` in the same commit.
+- Include the resulting version in every commit message, such as `feat: add a new hat (Alpha 0.4.1)`.
+- Use prefixes such as `fix` and `feat` to describe the change. The same third-number increment applies to both.
 
 ## Version History
 
