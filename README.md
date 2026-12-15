@@ -7,7 +7,7 @@
 [![Minecraft](https://img.shields.io/badge/Minecraft-1.21.1-62B47A?style=flat-square)](https://www.minecraft.net/)
 [![NeoForge](https://img.shields.io/badge/NeoForge-21.1.268-F28C28?style=flat-square)](https://neoforged.net/)
 [![Java](https://img.shields.io/badge/Java-21-ED8B00?style=flat-square&logo=openjdk&logoColor=white)](https://adoptium.net/)
-[![Version](https://img.shields.io/badge/Version-Alpha%200.5.3-blueviolet?style=flat-square)](#version-history)
+[![Version](https://img.shields.io/badge/Version-Alpha%200.5.4-blueviolet?style=flat-square)](#version-history)
 [![License](https://img.shields.io/badge/License-All%20Rights%20Reserved-red?style=flat-square)](./TEMPLATE_LICENSE.txt)
 
 </div>
@@ -46,6 +46,9 @@ The inventory meshes use the same geometry and texture layout as the worn access
 | Red-Band Top Hat | `top_hat` |
 | Straw Hat | `straw_hat` |
 | Blue Bobble Hat | `warm_hat_2` |
+| Candle Hat | `candle_hat` |
+| Devil Horns | `devil_horns` |
+| Simple Cowboy Hat | `simple_cowboy_hat` |
 
 ## Getting Started
 
@@ -136,7 +139,7 @@ src/
 
 ## Versioning
 
-**Current version:** `Alpha 0.5.3`
+**Current version:** `Alpha 0.5.4`
 
 The project uses the `Alpha X.Y.Z` format.
 
@@ -151,7 +154,11 @@ The project uses the `Alpha X.Y.Z` format.
 
 ## Version History
 
-### Alpha 0.5.3 (Current)
+### Alpha 0.5.4 (Current)
+
+- Added Candle Hat, Devil Horns, and Simple Cowboy Hat with 3D inventory models and names in all eight languages.
+
+### Alpha 0.5.3
 
 - Added French, Ukrainian, and Polish translations for all accessories.
 

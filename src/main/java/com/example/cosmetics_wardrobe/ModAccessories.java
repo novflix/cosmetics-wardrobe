@@ -71,6 +71,12 @@ public final class ModAccessories {
 
     public static final DeferredItem<ArmorItem> STRAW_HAT = accessory("straw_hat", BodyPart.HEAD);
 
+    public static final DeferredItem<ArmorItem> CANDLE_HAT = accessory("candle_hat", BodyPart.HEAD);
+
+    public static final DeferredItem<ArmorItem> DEVIL_HORNS = accessory("devil_horns", BodyPart.HEAD);
+
+    public static final DeferredItem<ArmorItem> SIMPLE_COWBOY_HAT = accessory("simple_cowboy_hat", BodyPart.HEAD);
+
     public static DeferredItem<ArmorItem> accessory(String id, BodyPart bodyPart) {
 
         Holder<ArmorMaterial> material = MATERIALS.register(id, () -> new ArmorMaterial(

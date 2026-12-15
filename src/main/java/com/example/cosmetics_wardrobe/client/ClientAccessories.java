@@ -38,6 +38,9 @@ public final class ClientAccessories {
         addModel(event, ModAccessories.JUDGES_WIG, JudgesWigModel::create);
         addModel(event, ModAccessories.TOP_HAT, TopHatModel::create);
         addModel(event, ModAccessories.STRAW_HAT, StrawHatModel::create);
+        addModel(event, ModAccessories.CANDLE_HAT, CandleHatModel::create);
+        addModel(event, ModAccessories.DEVIL_HORNS, DevilHornsModel::create);
+        addModel(event, ModAccessories.SIMPLE_COWBOY_HAT, SimpleCowboyHatModel::create);
 
     }
 

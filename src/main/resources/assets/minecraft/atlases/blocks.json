@@ -14,6 +14,9 @@
     {"type": "minecraft:single", "resource": "cosmetics_wardrobe:models/armor/viking_helmet_layer_1"},
     {"type": "minecraft:single", "resource": "cosmetics_wardrobe:models/armor/warm_hat_2_layer_1"},
     {"type": "minecraft:single", "resource": "cosmetics_wardrobe:models/armor/warm_hat_layer_1"},
-    {"type": "minecraft:single", "resource": "cosmetics_wardrobe:models/armor/wizards_hat_layer_1"}
+    {"type": "minecraft:single", "resource": "cosmetics_wardrobe:models/armor/wizards_hat_layer_1"},
+    {"type": "minecraft:single", "resource": "cosmetics_wardrobe:models/armor/candle_hat_layer_1"},
+    {"type": "minecraft:single", "resource": "cosmetics_wardrobe:models/armor/devil_horns_layer_1"},
+    {"type": "minecraft:single", "resource": "cosmetics_wardrobe:models/armor/simple_cowboy_hat_layer_1"}
   ]
 }
