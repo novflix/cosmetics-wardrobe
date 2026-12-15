@@ -31,20 +31,20 @@ The inventory meshes use the same geometry and texture layout as the worn access
 | Item | ID |
 |------|----|
 | Blue Headphones | `blue_headphones` |
-| Wizard's Hat | `wizards_hat` |
-| Simple Clown Mask | `simple_clown_mask` |
+| Amethyst Wizard Hat | `wizards_hat` |
+| Red-Nose Clown Mask | `simple_clown_mask` |
 | Creeper Mask | `creeper_mask` |
-| Box | `box` |
+| Cardboard Box | `box` |
 | Rana's Hat | `ranas_hat` |
-| Warm Hat | `warm_hat` |
-| Chef's Hat | `chefs_hat` |
-| Viking Helmet | `viking_helmet` |
-| Miner's Helmet | `miners_helmet` |
-| Pilot's Helmet | `pilots_helmet` |
+| Fur Ushanka | `warm_hat` |
+| Chef's Toque | `chefs_hat` |
+| Horned Viking Helm | `viking_helmet` |
+| Miner's Hard Hat | `miners_helmet` |
+| Aviator Cap | `pilots_helmet` |
 | Judge's Wig | `judges_wig` |
-| Top Hat | `top_hat` |
+| Red-Band Top Hat | `top_hat` |
 | Straw Hat | `straw_hat` |
-| Warm Hat 2 | `warm_hat_2` |
+| Blue Bobble Hat | `warm_hat_2` |
 
 ## Getting Started
 
@@ -119,7 +119,7 @@ src/
 │   │       ├── AccessoryMesh.java         # Shared model mesh helper
 │   │       └── *Model.java                # Per-accessory 3D models
 │   ├── resources/assets/cosmetics_wardrobe/
-│   │   ├── lang/                          # Localization (en_us, ru_ru)
+│   │   ├── lang/                          # English, Russian, Spanish, Brazilian Portuguese, German
 │   │   ├── models/item/                   # Item model references and OBJ meshes
 │   │   └── textures/                      # Item and armor textures
 │   └── templates/
